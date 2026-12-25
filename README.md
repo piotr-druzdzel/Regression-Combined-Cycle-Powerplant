@@ -63,13 +63,14 @@ On a random split, the more flexible the model, the better it looks. On unseen d
 ## Method
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
 flowchart LR
-    A["UCI archive<br/>SHA-256 checked"] --> B["5 sheets:<br/>same rows?"]
-    B --> C["One sheet,<br/>41 duplicates dropped"]
-    C --> D["Hours grouped<br/>by vacuum reading"]
-    D --> E["5 models x 2 schemes<br/>15 folds each"]
+    A["UCI archive<br/>5 sheets with the<br/>same rows, 41<br/>duplicates dropped"] --> D["Hours grouped<br/>by vacuum<br/>reading"]
+    D --> E["5 models x<br/>2 schemes,<br/>15 folds each"]
     E --> F["Additive splines:<br/>residuals, effects"]
     F --> G["MW per °C,<br/>days resampled"]
+    G ~~~ pad["...................."]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 | | |

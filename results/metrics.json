@@ -1,0 +1,163 @@
+{
+  "data": {
+    "sheets": 5,
+    "rows_per_sheet": 9568,
+    "duplicates": 41,
+    "hours": 9527
+  },
+  "groups": {
+    "readings": 634,
+    "median_hours": 16.0,
+    "pressure_spread_same": 0.7961391210083757,
+    "pressure_spread_nearby": 4.326834676518318,
+    "output_spread_same": 3.44558181704789,
+    "output_spread_nearby": 6.919086281497963
+  },
+  "rmse": {
+    "Average": {
+      "random": 17.03887237676791,
+      "random_std": 0.14044844779730936,
+      "unseen": 17.035123460961824,
+      "unseen_std": 0.6745628261815207
+    },
+    "Linear regression": {
+      "random": 4.5604296399278486,
+      "random_std": 0.07504829605805313,
+      "unseen": 4.5753103276957,
+      "unseen_std": 0.17686411680298703
+    },
+    "Additive splines": {
+      "random": 4.178772932740432,
+      "random_std": 0.09376051702497243,
+      "unseen": 4.269000993903335,
+      "unseen_std": 0.16674816767465683
+    },
+    "Boosted trees, depth 3": {
+      "random": 3.6430241584777834,
+      "random_std": 0.10701782558262779,
+      "unseen": 4.294599437713623,
+      "unseen_std": 0.15776174305549923
+    },
+    "Boosted trees, XGBoost defaults": {
+      "random": 3.1660935560862224,
+      "random_std": 0.10024004092641113,
+      "unseen": 4.661111672719319,
+      "unseen_std": 0.15109513782390907
+    }
+  },
+  "paired": {
+    "splines_vs_linear": {
+      "gain": 0.3063093337923644,
+      "wins": 15,
+      "folds": 15
+    },
+    "splines_vs_defaults": {
+      "gain": 0.39211067881598466,
+      "wins": 15,
+      "folds": 15
+    },
+    "linear_vs_defaults": {
+      "gain": 0.08580134502362023,
+      "wins": 10,
+      "folds": 15
+    },
+    "shallow_vs_splines": {
+      "gain": -0.025598443810288085,
+      "wins": 7,
+      "folds": 15
+    }
+  },
+  "accuracy": {
+    "rmse": 4.2453529628547395,
+    "rmse_share": 0.009344084132238188,
+    "abs_error_q95": 8.00097292746928,
+    "abs_error_median": 2.7839771050033164,
+    "mean_output": 454.3359095203106,
+    "output_std": 17.039080412855856
+  },
+  "residuals": {
+    "below": 15,
+    "above": 0,
+    "threshold": 20,
+    "largest_surplus": 18.464974717543953,
+    "largest_shortfall": -46.56891221747168,
+    "linear_hot": 3.296157523560384,
+    "linear_mid": -1.1913571476442195,
+    "splines_hot": -0.14192113985709248,
+    "skew": -0.6641118319781278,
+    "worst_cool": 5
+  },
+  "effects": {
+    "AT": -42.53572181290514,
+    "V": -10.011789644397766,
+    "AP": 1.9480160978082495,
+    "RH": -5.63818989813268
+  },
+  "temperature": {
+    "slope": -1.9735657603920613,
+    "slope_share": -0.00434384718231002,
+    "day_low": -2.057467239764468,
+    "day_high": -1.880727119103792,
+    "hour_low": -2.005582043288314,
+    "hour_high": -1.9421484959026747,
+    "total": -2.169615467551536,
+    "local": {
+      "10": {
+        "slope": -2.5016800883328187,
+        "low": -2.755743732371691,
+        "high": -2.2094035789170436
+      },
+      "20": {
+        "slope": -1.8096860211130092,
+        "low": -2.0239835014062777,
+        "high": -1.587029818223364
+      },
+      "30": {
+        "slope": -0.7242905653768617,
+        "low": -0.9398965677392681,
+        "high": -0.5096215798294708
+      }
+    }
+  },
+  "quoted": {
+    "rows_per_sheet": "9,568",
+    "hours": "9,527",
+    "duplicates": "41",
+    "readings": "634",
+    "median_hours": "median of 16 hours",
+    "pressure_spread_same": "0.8 mbar",
+    "pressure_spread_nearby": "4.3 mbar",
+    "baseline": "17.0 MW",
+    "linear_unseen": "4.58",
+    "splines_unseen": "4.27",
+    "shallow_unseen": "4.29",
+    "defaults_unseen": "4.66",
+    "defaults_random": "3.17",
+    "linear_random": "4.56",
+    "splines_wins": "15 of 15",
+    "rmse_share": "0.9%",
+    "abs_error_q95": "±8.0 MW",
+    "abs_error_median": "±2.8 MW",
+    "large_misses": "All 15 misses over 20 MW are shortfalls",
+    "largest_shortfall": "47 MW",
+    "worst_cool": "the 5 largest are all hours under 10 °C",
+    "linear_hot": "3.3 MW",
+    "effect_AT": "−43 MW",
+    "effect_V": "−10 MW",
+    "effect_AP": "+2 MW",
+    "effect_RH": "−6 MW",
+    "slope": "−1.97 MW per °C",
+    "slope_interval": "−2.06 to −1.88",
+    "slope_interval_hours": "−2.01 to −1.94",
+    "slope_share": "0.43%",
+    "total": "−2.17 MW per °C",
+    "slope_10": "−2.5 MW per °C (−2.8 to −2.2)",
+    "slope_20": "−1.8 MW per °C (−2.0 to −1.6)",
+    "slope_30": "−0.7 MW per °C (−0.9 to −0.5)",
+    "row Average": "| Average | 17.04 ± 0.14 | 17.04 ± 0.67 |",
+    "row Linear regression": "| Linear regression | 4.56 ± 0.08 | 4.58 ± 0.18 |",
+    "row Additive splines": "| Additive splines | 4.18 ± 0.09 | 4.27 ± 0.17 |",
+    "row Boosted trees, depth 3": "| Boosted trees, depth 3 | 3.64 ± 0.11 | 4.29 ± 0.16 |",
+    "row Boosted trees, XGBoost defaults": "| Boosted trees, XGBoost defaults | 3.17 ± 0.10 | 4.66 ± 0.15 |"
+  }
+}
